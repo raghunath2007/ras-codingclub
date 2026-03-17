@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        .button{
+            background-color: blue;
+            padding: 9px;
+            border-radius:12cm ;
+            
+            transition: 1.0s;
+            border: dotted;
+            cursor: crosshair;
+          
+        }
+        .btn1:hover{
+            background-color: red;
+            border: 2px dotted yellow;
+            transform: scale(1,2);
+            
+        }
+        .btn2:hover{
+            background-color: green;
+            border: dotted darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+    <button type="button">Normal</button>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="Delete">Delete</button>
+    <br>
+    <br>
+    <br>
+
+    <!--button example with classes-->
+    <button class="button btn1">click me!</button>
+    <button class="button btn2">click me!</button>
+      <!--java script example-->
+          <button onclick="alert( 'button is clicked')">button</button>
+            <!--inside a form  for submit-->
+            <form> 
+                name:<input type="alphabet">
+                <button type="reset">reset</button>
+                name:<input type="password">
+                <button type="submit">Submit</button>
+                name:<input type="password">
+                <button type="delete">delete</button>
+
+            </form>
+</body>
+</html>
