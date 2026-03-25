@@ -1,0 +1,53 @@
+.container{ 
+    display: flex;
+    flex-direction:row;
+      justify-content: center;
+    border: 20px solid;
+    border-width: 10px;
+    border-style: double;
+    border-radius: 129;
+  
+    height: 30cm;  
+    flex-wrap: wrap;
+    gap: 10px;
+ 
+     
+}
+.box{
+   width: 150px;
+   height: 125px;
+   font-size: 7em;
+   text-align:center;
+   border-radius: 15px;
+  
+}
+#box1{ 
+    background-color: brown;
+    font-size: 8em;
+    align-self: center;
+}
+
+#box2{ 
+    background-color: green;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box3{ 
+    background-color: rgb(79, 42, 165);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#box4{ 
+    background-color: rgb(128, 165, 42);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#box5{ 
+    background-color: rgb(42, 140, 165);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#box6{ 
+    background-color:darkorange;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
